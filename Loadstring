@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/t24296677-creator/ghosthubtestkey/refs/heads/main/Ghosthubscript_noauth.txt"))()
